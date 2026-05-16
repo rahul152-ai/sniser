@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background: #0f1416;
+  color: #e9eef0;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+/* subtle scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0f1416;
+}
+::-webkit-scrollbar-thumb {
+  background: #262d30;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9dd84a;
+}
